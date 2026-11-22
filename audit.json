@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T09:33:08.638Z",
+  "generated": "2026-11-22T09:39:08.306Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -61,10 +61,16 @@
           "title": "SHOMER app · שומר - Citizens for Citizens"
         }
       ],
-      "errors": [],
-      "http4xx": [],
+      "errors": [
+        "CONSOLE: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "http4xx": [
+        "404 https://www.shomer-app.co.il/'+photo+'",
+        "404 https://www.shomer-app.co.il/'+e.photo+'",
+        "404 https://www.shomer-app.co.il/'+ESC(a.subjPhoto)+'"
+      ],
       "status": 200,
-      "verdict": "PASS",
+      "verdict": "FAIL",
       "title": "SHOMER app · שומר - Citizens for Citizens"
     },
     {
@@ -313,14 +319,14 @@
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 4153,
+          "textLen": 4136,
           "controls": 51,
           "title": "3Shamrocks Studio"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 4136,
+          "textLen": 4153,
           "controls": 67,
           "title": "3Shamrocks Studio"
         }
