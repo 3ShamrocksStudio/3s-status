@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T11:07:03.032Z",
+  "generated": "2026-11-26T10:44:40.032Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -9,22 +9,22 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 968,
-          "controls": 18,
+          "textLen": 1571,
+          "controls": 21,
           "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 979,
-          "controls": 18,
+          "textLen": 1582,
+          "controls": 21,
           "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 964,
-          "controls": 17,
+          "textLen": 1567,
+          "controls": 20,
           "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
         }
       ],
@@ -306,7 +306,7 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 4098,
+          "textLen": 4115,
           "controls": 54,
           "title": "3Shamrocks Studio · Dave Markovich, Product Design Director"
         },
