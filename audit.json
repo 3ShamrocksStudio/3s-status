@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T19:02:49.003Z",
+  "generated": "2026-12-03T00:15:54.414Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -61,10 +61,16 @@
           "title": "SHOMER app · שומר - Citizens for Citizens"
         }
       ],
-      "errors": [],
-      "http4xx": [],
+      "errors": [
+        "CONSOLE: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "http4xx": [
+        "404 https://www.shomer-app.co.il/'+photo+'",
+        "404 https://www.shomer-app.co.il/'+e.photo+'",
+        "404 https://www.shomer-app.co.il/'+ESC(a.subjPhoto)+'"
+      ],
       "status": 200,
-      "verdict": "PASS",
+      "verdict": "FAIL",
       "title": "SHOMER app · שומר - Citizens for Citizens"
     },
     {
@@ -306,14 +312,14 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 4169,
+          "textLen": 4186,
           "controls": 54,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 4224,
+          "textLen": 4207,
           "controls": 51,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
