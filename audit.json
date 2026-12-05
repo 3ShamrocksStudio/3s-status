@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T03:04:18.671Z",
+  "generated": "2026-12-05T10:30:54.492Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -312,22 +312,22 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 4169,
-          "controls": 54,
+          "textLen": 4288,
+          "controls": 57,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 4224,
-          "controls": 51,
+          "textLen": 4343,
+          "controls": 54,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 4207,
-          "controls": 67,
+          "textLen": 4343,
+          "controls": 70,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         }
       ],
