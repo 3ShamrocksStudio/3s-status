@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T10:30:54.492Z",
+  "generated": "2026-12-06T10:12:26.998Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -65,8 +65,8 @@
         "CONSOLE: Failed to load resource: the server responded with a status of 404 ()"
       ],
       "http4xx": [
-        "404 https://www.shomer-app.co.il/'+photo+'",
         "404 https://www.shomer-app.co.il/'+e.photo+'",
+        "404 https://www.shomer-app.co.il/'+photo+'",
         "404 https://www.shomer-app.co.il/'+ESC(a.subjPhoto)+'"
       ],
       "status": 200,
@@ -319,7 +319,7 @@
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 4343,
+          "textLen": 4326,
           "controls": 54,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
