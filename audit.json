@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:38:49.792Z",
+  "generated": "2026-12-10T16:44:19.867Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -9,30 +9,30 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 1571,
+          "textLen": 1557,
           "controls": 21,
-          "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
+          "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 1582,
+          "textLen": 1568,
           "controls": 21,
-          "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
+          "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 1567,
+          "textLen": 1553,
           "controls": 20,
-          "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
+          "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         }
       ],
       "errors": [],
       "http4xx": [],
       "status": 200,
       "verdict": "PASS",
-      "title": "SHOMER app · שומר – הרשת הראשונה בישראל של אזרחים למען אזרחי"
+      "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
     },
     {
       "name": "SHOMER app",
