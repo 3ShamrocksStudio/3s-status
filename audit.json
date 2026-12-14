@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T15:51:25.057Z",
+  "generated": "2026-12-14T17:11:10.478Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -9,22 +9,22 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 1557,
-          "controls": 21,
+          "textLen": 1567,
+          "controls": 22,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 1568,
-          "controls": 21,
+          "textLen": 1578,
+          "controls": 22,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 1553,
-          "controls": 20,
+          "textLen": 1563,
+          "controls": 21,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         }
       ],
@@ -273,22 +273,22 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 165,
-          "controls": 4,
+          "textLen": 175,
+          "controls": 5,
           "title": "SH✡MER Nature — שומרים על מי שאין לו קול"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 180,
-          "controls": 5,
+          "textLen": 190,
+          "controls": 6,
           "title": "SH✡MER Nature — שומרים על מי שאין לו קול"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 180,
-          "controls": 5,
+          "textLen": 190,
+          "controls": 6,
           "title": "SH✡MER Nature — שומרים על מי שאין לו קול"
         }
       ],
@@ -306,21 +306,21 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 4201,
+          "textLen": 4184,
           "controls": 56,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 4222,
+          "textLen": 4239,
           "controls": 53,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 4222,
+          "textLen": 4239,
           "controls": 69,
           "title": "Dave Markovich, Product Design Director at 3Shamrocks Studio"
         }
