@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T08:19:26.744Z",
+  "generated": "2026-12-18T08:00:58.531Z",
   "results": [
     {
-      "check": "SHOMER apk vs site",
-      "verdict": "STALE",
-      "detail": "download gives v464, site is v465 — every new download gets an old app"
+      "check": "SHOMER version triple",
+      "verdict": "OK",
+      "detail": "all at v467"
     },
     {
       "check": "3shamrocks.com HTTPS",
