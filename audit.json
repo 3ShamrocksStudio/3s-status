@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T07:43:52.583Z",
+  "generated": "2026-12-20T07:53:40.210Z",
   "results": [
     {
       "name": "SHOMER site",
@@ -9,21 +9,21 @@
         {
           "vp": "phone",
           "hscroll": false,
-          "textLen": 1567,
+          "textLen": 1551,
           "controls": 22,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "tablet",
           "hscroll": false,
-          "textLen": 1578,
+          "textLen": 1562,
           "controls": 22,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         },
         {
           "vp": "desktop",
           "hscroll": false,
-          "textLen": 1563,
+          "textLen": 1547,
           "controls": 21,
           "title": "SHOMER app · שומר – הרשת של אזרחים למען אזרחים"
         }
