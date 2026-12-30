@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:23:48.886Z",
+  "generated": "2026-12-30T09:14:03.887Z",
   "results": [
     {
       "repo": "senior-helper",
@@ -13,7 +13,7 @@
       "repo": "shomer-app",
       "path": "shomer.html",
       "name": "SHOMER app",
-      "blocks": 11,
+      "blocks": 12,
       "fails": [],
       "verdict": "PASS"
     },
@@ -21,7 +21,7 @@
       "repo": "shomer-app",
       "path": "index.html",
       "name": "SHOMER site",
-      "blocks": 4,
+      "blocks": 5,
       "fails": [
         {
           "block": 2,

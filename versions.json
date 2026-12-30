@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-29T09:23:53.854Z",
+  "generated": "2026-12-30T09:14:18.571Z",
   "results": [
     {
       "check": "SHOMER version triple",
       "verdict": "OK",
-      "detail": "all at v470"
+      "detail": "all at v478"
     },
     {
       "check": "3shamrocks.com HTTPS",
